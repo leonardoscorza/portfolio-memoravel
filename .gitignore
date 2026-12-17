@@ -1,0 +1,14 @@
+.DS_Store
+._*
+.env
+.env.*
+.vercel/
+node_modules/
+*.log
+*.key
+*.pem
+*.p12
+*.pfx
+.npmrc
+.vscode/
+.idea/
